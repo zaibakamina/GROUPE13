@@ -123,3 +123,7 @@ L'exclusion de la valeur invalide réduit l'effectif TRT de Westhaven à deux me
 - Différences de méthodes de quantification en IF : Northbridge utilise une binarisation du signal, tandis que Westhaven et notre groupe mesurent l’intensité moyenne du canal rouge.
 - Faible nombre d’images analysées et absence de répétitions biologiques indépendantes, limitant la généralisation des observations.
 - Absence de calibration physique des images de viabilité, empêchant l'expression des surfaces en unités réelles.
+
+## 8. Conclusion
+
+Cette étude a permis de comparer les résultats de l’analyse IHC, de l’immunofluorescence (IF) et de la viabilité cellulaire afin d’évaluer les effets du traitement sur les cellules du cancer colorectal. Les résultats montrent une diminution globale du signal EpCAM et de la viabilité apparente après traitement. Cependant, les divergences méthodologiques entre les laboratoires et notre groupe, ainsi que les limites d’analyse, imposent une interprétation prudente sans conclure à une efficacité clinique démontrée.
