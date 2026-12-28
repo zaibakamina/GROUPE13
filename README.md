@@ -99,6 +99,19 @@ Les trois équipes montrent une diminution de la viabilité apparente après tra
 
 ![Comparaison de la viabilité](resultat/figures/viability_comparison.png)
 
+## 5. Évaluation FAIR et Open Science
+
+Les données brutes et nettoyées, les tableaux, les graphiques et les notebooks Python sont organisés dans un dépôt GitHub. Les formats CSV et IPYNB facilitent l'accès, la consultation et la réutilisation des résultats. La conservation des fichiers originaux garantit la traçabilité des analyses.
+
+## 6. Discussion
+
+Les résultats montrent une diminution du signal mesuré après traitement en IHC et en IF, ainsi qu'une baisse de la viabilité apparente. Toutefois, l'ampleur de ces variations diffère entre les équipes et dépend des paramètres d'analyse.
+
+En IHC, les résultats de notre groupe ne permettent pas de confirmer la spécificité du marquage, puisque le contrôle négatif présente une surface mesurée supérieure à celle du contrôle positif. Les différences de seuils entre laboratoires peuvent également modifier les valeurs obtenues.
+
+En IF, la diminution du signal rouge est de 55,01 % avec la méthode non binarisée de Westhaven et de notre groupe. La diminution de 68,88 % rapportée par Northbridge repose sur une méthode de binarisation différente et ne représente donc pas la même mesure. De plus, le champ TRT est un dérivé numérique du champ POS et non une acquisition biologique indépendante.
+
+Enfin, la baisse de viabilité est observée dans les trois équipes, mais les différences de segmentation limitent la comparaison quantitative. Les données ne démontrent ni efficacité clinique ni mort cellulaire induite par EpCAM.
 
 Le nettoyage a également comporté la suppression des espaces superflus, la conversion des valeurs en données numériques et le contrôle des valeurs négatives et des pourcentages supérieurs à 100 %. Le fichier obtenu, measurements_clean.csv, contient 30 lignes. L'intégration des 16 mesures indépendantes de notre groupe donne 46 lignes dans comparison_all.csv.
 
