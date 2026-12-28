@@ -50,3 +50,11 @@ Sur VIAB_BEFORE.tif et VIAB_AFTER.tif, les canaux vert (vivantes) et rouge (mort
 
 ![Viabilité avant traitement](resultat/fiji_evidence/VIABILITY/Avanttraitment%28before%29.jpeg)
 ![Viabilité après traitement](resultat/fiji_evidence/VIABILITY/Apréstraitment%28after%29.jpeg)
+
+## 3. Contrôle qualité et nettoyage des données
+
+Le fichier brut measurements_raw.csv contient 34 lignes et 5 colonnes. Il a été conservé intact. Son audit sous Python a conduit à l'exclusion de quatre lignes, sans imputation ni reconstitution : une valeur manquante pour Northbridge IHC_NEG_02, une valeur impossible de 140 % pour Westhaven IHC_TRT_03 et deux doublons, concernant respectivement Northbridge IHC_NEG_01 et Westhaven IHC_NEG_02, dont une occurrence a été conservée.
+
+Le nettoyage a également comporté la suppression des espaces superflus, la conversion des valeurs en données numériques et le contrôle des valeurs négatives et des pourcentages supérieurs à 100 %. Le fichier obtenu, measurements_clean.csv, contient 30 lignes. L'intégration des 16 mesures indépendantes de notre groupe donne 46 lignes dans comparison_all.csv.
+
+L'exclusion de la valeur invalide réduit l'effectif TRT de Westhaven à deux mesures. Sa moyenne recalculée est de 28,80 %, contre 30,68 % annoncés initialement, et la diminution POS–TRT passe de −44,72 % à −48,12 %.
