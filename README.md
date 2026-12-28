@@ -116,3 +116,10 @@ Enfin, la baisse de viabilité est observée dans les trois équipes, mais les d
 Le nettoyage a également comporté la suppression des espaces superflus, la conversion des valeurs en données numériques et le contrôle des valeurs négatives et des pourcentages supérieurs à 100 %. Le fichier obtenu, measurements_clean.csv, contient 30 lignes. L'intégration des 16 mesures indépendantes de notre groupe donne 46 lignes dans comparison_all.csv.
 
 L'exclusion de la valeur invalide réduit l'effectif TRT de Westhaven à deux mesures. Sa moyenne recalculée est de 28,80 %, contre 30,68 % annoncés initialement, et la diminution POS–TRT passe de −44,72 % à −48,12 %.
+
+## 7. Limites de l’étude
+
+- Différences de seuils et de paramètres d’analyse entre les deux laboratoires et notre groupe.
+- Différences de méthodes de quantification en IF : Northbridge utilise une binarisation du signal, tandis que Westhaven et notre groupe mesurent l’intensité moyenne du canal rouge.
+- Faible nombre d’images analysées et absence de répétitions biologiques indépendantes, limitant la généralisation des observations.
+- Absence de calibration physique des images de viabilité, empêchant l'expression des surfaces en unités réelles.
