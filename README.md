@@ -10,11 +10,11 @@ Dans le cadre du programme ASTER, le Northbridge Institute for Experimental Phar
 
 ## 2. Matériel et méthodes expérimentales et quantification
 
-Les 14 images originales ont été conservées intactes. Les analyses d’imagerie ont été réalisées avec Fiji/ImageJ. Les mesures obtenues ont ensuite été regroupées, nettoyées et visualisées avec Python (`pandas`, `matplotlib`) dans Google Colab, à partir du notebook `analysis_starter.ipynb`. Les mesures réalisées par notre groupe ont été enregistrées dans `fiji_results.csv`, tandis que les données des deux laboratoires ont été regroupées dans `measurements_raw.csv`.
+Les 14 images originales ont été conservées intactes. Les analyses d'imagerie ont été réalisées avec Fiji/ImageJ, puis les mesures ont été regroupées, nettoyées et visualisées sous Python (pandas, matplotlib) dans Google Colab, à partir du notebook analysis_starter.ipynb. Les mesures indépendantes de notre groupe ont été enregistrées dans fiji_results.csv, tandis que les données des laboratoires ont été regroupées dans measurements_raw.csv.
 
 ### 2.1. Immunohistochimie (IHC)
 
-Neuf champs entiers ont été examinés : trois contrôles négatifs sans anticorps primaire (`IHC_NEG_01` à `03`), trois champs positifs (`IHC_POS_01` à `03`) et trois champs traités (`IHC_TRT_01` à `03`). La déconvolution des couleurs (`Colour Deconvolution`, profil H-DAB) a permis de sélectionner le canal `Colour_2`. Un seuillage automatique d’Otsu a été appliqué, puis la surface marquée (`%Area`) a été mesurée avec `Area Fraction` et `Limit to threshold`.
+Neuf champs entiers ont été examinés : trois contrôles sans anticorps primaire (IHC_NEG_01 à 03, bruit de fond/signal non spécifique), trois champs CCR non traités (IHC_POS_01 à 03, référence) et trois champs CCR traités (IHC_TRT_01 à 03). Le protocole déclaré repose sur Colour Deconvolution (H-DAB), le canal Colour_2, un seuillage puis %Area (Area fraction, Limit to threshold). Un seuil automatique d'Otsu a été testé, mais sa sensibilité à chaque image et à l'absence de marquage franc limite son usage pour une comparaison uniforme.
 
 **Preuves d'analyse Fiji (IHC) — Contrôle négatif (NEG)**
 
@@ -34,3 +34,12 @@ Neuf champs entiers ont été examinés : trois contrôles négatifs sans antico
 ![IHC TRT 02](resultat/fiji_evidence/IHC/IHC-TRT-02.jpeg)
 ![IHC TRT 03](resultat/fiji_evidence/IHC/IHC-TRT-03.jpeg)
 
+### 2.2. Immunofluorescence (IF) et viabilité cellulaire
+
+Sur IF_NEG_01, IF_POS_01 et IF_TRT_01 (EpCAM en rouge, noyaux en bleu), les canaux ont été séparés (Split Channels) et mean_red (échelle 0–255) a été mesurée sur l'image entière sans ROI, sans seuillage et sans binarisation.
+
+**Preuves d'analyse Fiji (IF) — Expression d’EpCAM**
+
+![IF NEG 01](resultat/fiji_evidence/IF/IF-NEG-01.jpg)
+![IF POS 01](resultat/fiji_evidence/IF/IF-POS-01.jpg)
+![IF TRT 01](resultat/fiji_evidence/IF/IF-TRT-01.jpg)
