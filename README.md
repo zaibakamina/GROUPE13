@@ -43,3 +43,10 @@ Sur IF_NEG_01, IF_POS_01 et IF_TRT_01 (EpCAM en rouge, noyaux en bleu), les cana
 ![IF NEG 01](resultat/fiji_evidence/IF/IF-NEG-01.jpg)
 ![IF POS 01](resultat/fiji_evidence/IF/IF-POS-01.jpg)
 ![IF TRT 01](resultat/fiji_evidence/IF/IF-TRT-01.jpg)
+
+Sur VIAB_BEFORE.tif et VIAB_AFTER.tif, les canaux vert (vivantes) et rouge (mortes) ont été séparés, seuillés puis comptés par Analyze Particles. La viabilité apparente vaut : vivantes / (vivantes + mortes) × 100, en pixels² faute de calibration physique.
+
+**Preuves d'analyse Fiji — Viabilité cellulaire**
+
+![Viabilité avant traitement](resultat/fiji_evidence/VIABILITY/Avanttraitment%28before%29.jpeg)
+![Viabilité après traitement](resultat/fiji_evidence/VIABILITY/Apréstraitment%28after%29.jpeg)
