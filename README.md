@@ -55,6 +55,25 @@ Sur VIAB_BEFORE.tif et VIAB_AFTER.tif, les canaux vert (vivantes) et rouge (mort
 
 Le fichier brut measurements_raw.csv contient 34 lignes et 5 colonnes. Il a été conservé intact. Son audit sous Python a conduit à l'exclusion de quatre lignes, sans imputation ni reconstitution : une valeur manquante pour Northbridge IHC_NEG_02, une valeur impossible de 140 % pour Westhaven IHC_TRT_03 et deux doublons, concernant respectivement Northbridge IHC_NEG_01 et Westhaven IHC_NEG_02, dont une occurrence a été conservée.
 
+## 4. Résultats et analyse comparative
+
+Les données nettoyées ont été traitées sous Python. Les tableaux récapitulatifs ont permis de comparer les moyennes et les effectifs des trois équipes. Deux graphiques ont également été générés avec Matplotlib : la comparaison IHC et celle de la viabilité. Les résultats IF sont présentés sous forme de tableau.
+
+### 4.1. Immunohistochimie (IHC)
+
+| Condition | Northbridge, moyenne % (n) | Westhaven, moyenne % (n) | Notre groupe, moyenne % (n) |
+|---|---:|---:|---:|
+| NEG | 0,00 (2) | 0,00 (3) | 82,88 (3) |
+| POS | 40,82 (3) | 55,51 (3) | 79,90 (3) |
+| TRT | 9,77 (3) | 28,80 (2) | 66,33 (3) |
+| Variation POS → TRT | −76,06 % | −48,12 % | −16,99 % |
+
+Les trois équipes présentent une diminution de la surface DAB mesurée entre POS et TRT. Cependant, les résultats de notre groupe révèlent une incohérence importante : la moyenne NEG (82,88 %) dépasse la moyenne POS (79,90 %). Ce résultat ne correspond pas à la description qualitative des images et nécessite une vérification du canal sélectionné et du seuillage. Les laboratoires utilisent également des intervalles différents : 0–75 pour Northbridge et 0–150 pour Westhaven, ce qui limite la comparaison directe.
+
+*Figure 1. Comparaison de la surface DAB moyenne (%) entre les trois équipes et les conditions expérimentales. Graphique réalisé sous Python.*
+
+![Comparaison IHC](resultat/figures/ihc_comparison.png)
+
 Le nettoyage a également comporté la suppression des espaces superflus, la conversion des valeurs en données numériques et le contrôle des valeurs négatives et des pourcentages supérieurs à 100 %. Le fichier obtenu, measurements_clean.csv, contient 30 lignes. L'intégration des 16 mesures indépendantes de notre groupe donne 46 lignes dans comparison_all.csv.
 
 L'exclusion de la valeur invalide réduit l'effectif TRT de Westhaven à deux mesures. Sa moyenne recalculée est de 28,80 %, contre 30,68 % annoncés initialement, et la diminution POS–TRT passe de −44,72 % à −48,12 %.
