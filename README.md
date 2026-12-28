@@ -74,6 +74,32 @@ Les trois équipes présentent une diminution de la surface DAB mesurée entre P
 
 ![Comparaison IHC](resultat/figures/ihc_comparison.png)
 
+### 4.2. Immunofluorescence (IF)
+
+| Condition | Northbridge | Westhaven | Notre groupe |
+|---|---:|---:|---:|
+| NEG | 0,00 | 1,58 | 1,58 |
+| POS | 135,57 | 64,05 | 64,05 |
+| TRT | 42,19 | 28,81 | 28,81 |
+| Variation POS → TRT | −68,88 % | −55,01 % | −55,01 % |
+
+Les valeurs de notre groupe concordent avec celles de Westhaven : le signal rouge est faible en NEG, élevé en POS et diminué en TRT. Toutefois, Northbridge a appliqué une binarisation à seuil 50 (pixels ≥ 50 transformés en 255), contrairement aux mesures d'intensité moyenne non binarisées de Westhaven et de notre groupe. Les valeurs ne sont donc pas directement comparables.
+
+### 4.3. Viabilité cellulaire
+
+| Équipe | Vivantes / mortes avant | Viabilité avant | Vivantes / mortes après | Viabilité après |
+|---|---|---:|---|---:|
+| Northbridge | 52 / 5 | 91,23 % | 28 / 27 | 50,91 % |
+| Westhaven | 52 / 1 | 98,11 % | 24 / 22 | 52,17 % |
+| Notre groupe | 118 / 10 | 92,19 % | 81 / 43 | 65,32 % |
+
+Les trois équipes montrent une diminution de la viabilité apparente après traitement. Notre groupe présente la valeur après traitement la plus élevée (65,32 %). Cependant, les paramètres de comptage diffèrent : la taille minimale des particules est de 200 pixels² chez Northbridge et de 1000 pixels² chez Westhaven. Cette différence peut modifier le nombre de cellules détectées.
+
+*Figure 2. Comparaison de la viabilité cellulaire avant et après traitement. Graphique réalisé sous Python.*
+
+![Comparaison de la viabilité](resultat/figures/viability_comparison.png)
+
+
 Le nettoyage a également comporté la suppression des espaces superflus, la conversion des valeurs en données numériques et le contrôle des valeurs négatives et des pourcentages supérieurs à 100 %. Le fichier obtenu, measurements_clean.csv, contient 30 lignes. L'intégration des 16 mesures indépendantes de notre groupe donne 46 lignes dans comparison_all.csv.
 
 L'exclusion de la valeur invalide réduit l'effectif TRT de Westhaven à deux mesures. Sa moyenne recalculée est de 28,80 %, contre 30,68 % annoncés initialement, et la diminution POS–TRT passe de −44,72 % à −48,12 %.
