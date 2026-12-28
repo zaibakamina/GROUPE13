@@ -16,20 +16,21 @@ Les 14 images originales ont été conservées intactes. Les analyses d’imager
 
 Neuf champs entiers ont été examinés : trois contrôles négatifs sans anticorps primaire (`IHC_NEG_01` à `03`), trois champs positifs (`IHC_POS_01` à `03`) et trois champs traités (`IHC_TRT_01` à `03`). La déconvolution des couleurs (`Colour Deconvolution`, profil H-DAB) a permis de sélectionner le canal `Colour_2`. Un seuillage automatique d’Otsu a été appliqué, puis la surface marquée (`%Area`) a été mesurée avec `Area Fraction` et `Limit to threshold`.
 
-**Images IHC — Contrôle négatif (NEG)**
+**Preuves d'analyse Fiji (IHC) — Contrôle négatif (NEG)**
 
-![IHC NEG 01](images/IHC_NEG_01.png)
-![IHC NEG 02](images/IHC_NEG_02.png)
-![IHC NEG 03](images/IHC_NEG_03.png)
+![IHC NEG 01](resultat/fiji_evidence/IHC/IH-NEG-01.jpg)
+![IHC NEG 02](resultat/fiji_evidence/IHC/IH-NEG-02.jpg)
+![IHC NEG 03](resultat/fiji_evidence/IHC/IH-NEG-03.jpg)
 
 **Contrôle positif (POS)**
 
-![IHC POS 01](images/IHC_POS_01.png)
-![IHC POS 02](images/IHC_POS_02.png)
-![IHC POS 03](images/IHC_POS_03.png)
+![IHC POS 01](resultat/fiji_evidence/IHC/IHC-POS-01.jpg)
+![IHC POS 02](resultat/fiji_evidence/IHC/IHC-POS-02.jpg)
+![IHC POS 03](resultat/fiji_evidence/IHC/IHC-POS-03.jpg)
 
 **Condition traitée (TRT)**
 
-![IHC TRT 01](images/IHC_TRT_01.png)
-![IHC TRT 02](images/IHC_TRT_02.png)
-![IHC TRT 03](images/IHC_TRT_03.png)
+![IHC TRT 01](resultat/fiji_evidence/IHC/IHC-TRT-01.jpeg)
+![IHC TRT 02](resultat/fiji_evidence/IHC/IHC-TRT-02.jpeg)
+![IHC TRT 03](resultat/fiji_evidence/IHC/IHC-TRT-03.jpeg)
+
