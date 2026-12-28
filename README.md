@@ -127,3 +127,16 @@ L'exclusion de la valeur invalide réduit l'effectif TRT de Westhaven à deux me
 ## 8. Conclusion
 
 Cette étude a permis de comparer les résultats de l’analyse IHC, de l’immunofluorescence (IF) et de la viabilité cellulaire afin d’évaluer les effets du traitement sur les cellules du cancer colorectal. Les résultats montrent une diminution globale du signal EpCAM et de la viabilité apparente après traitement. Cependant, les divergences méthodologiques entre les laboratoires et notre groupe, ainsi que les limites d’analyse, imposent une interprétation prudente sans conclure à une efficacité clinique démontrée.
+
+### Répartition des contributions au rapport
+
+| Membre | Parties réalisées |
+|---|---|
+| HOUT hayam | **IHC – Immunohistochimie**<br>1. Introduction et objectifs<br>2.1. Analyse IHC<br>4.1. Résultats IHC |
+| KHETTABI Nadine | **IF – Immunofluorescence**<br>2.2. Analyse IF<br>4.2. Résultats IF<br>5. FAIR et Open Science |
+| Mimeche yasmine | **Viabilité cellulaire**<br>2.3. Analyse de la viabilité<br>4.3. Résultats de la viabilité<br>7. Limites de l’étude<br>8. Conclusion générale |
+| Zaibak amina | **Python / Google Colab**<br>3. Contrôle qualité et nettoyage<br>4.4. Synthèse comparative<br>Tableaux et graphiques<br>6. Discussion générale |
+
+### Déclaration d’utilisation de l’IA
+
+Une assistance par intelligence artificielle a été utilisée dans le cadre de ce travail pour vérifier certaines manipulations, commandes et étapes d’analyse réalisées avec le logiciel Fiji, puis pour aider à la rédaction et à la vérification de codes Python utilisés dans l’analyse des données. L’IA a été utilisée comme outil d’assistance et de vérification.
